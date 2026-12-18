@@ -62,7 +62,7 @@ simpleDatabase7/
 
 1. Open `deplacemment.sln` in Visual Studio.
 2. Restore the NuGet packages listed in `simpleDatabase7/packages.config`.
-3. Set the SQL Server connection string in `simpleDatabase7/Program.cs` to your own server and credentials.
+3. In `simpleDatabase7`, copy `simpleDatabase7/connectionStrings.example.config` to `simpleDatabase7/connectionStrings.config` and put your own SQL Server server, database and credentials in it. `connectionStrings.config` is ignored by git, so the password stays on your machine.
 4. Build and run the `simpleDatabase7` project. The application starts on the home window (`acceulle`).
 
 ## Usage

@@ -2,6 +2,7 @@
 using System.Collections.Generic;
 using System.Data.OleDb;
 using System.Data.SqlClient;
+using System.Configuration;
 using System.Data.SQLite;
 using System.Linq;
 using System.Threading.Tasks;
@@ -29,7 +30,7 @@ namespace simpleDatabase7
         // public static OleDbConnection sql_con = new OleDbConnection(@"Provider=Microsoft.ACE.OLEDB.12.0;Data Source= " + filePath + "/base_Donné-deplacement.accdb");
         // public static SqlConnection sql_con = new SqlConnection("Data Source=hamza;Initial Catalog=base_Donné_deplacement;Integrated Security=True;MultipleActiveResultSets = True;");
 
-        public static SqlConnection sql_con = new SqlConnection(@"server =192.168.100.92;database = base_Donné-deplacement ; user id = log1; password=P@ssword1965** ;MultipleActiveResultSets =True;");
+        public static SqlConnection sql_con = new SqlConnection(ConfigurationManager.ConnectionStrings["DeplacementDb"].ConnectionString);
 
 
         // public static SQLiteConnection sql_con = new SQLiteConnection(@"Data Source=" + filePath + "/base_Donné-deplacement.db3");
